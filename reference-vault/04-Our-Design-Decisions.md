@@ -11,7 +11,7 @@ Base: retheme of the *Throw Food for Dinosaurs* template (training, server-decid
 - Sizes: Tiny x0.6, Normal x1, Big x2, Huge x4, Colossal x10. Mutations: Golden, Frosted, Rainbow, Glitch, Cosmic. Starting numbers only — to be balanced.
 - Five weathers, one per mutation, boosting that mutation's chance; shared cutscene recoloured; HUD countdown.
 - **Catch = swat.** After the throw, ants roam across a fixed screen view with rarity labels; tap one with the **swatter** (item tiers). Unlimited misses, no timer, rarer = spawns less. Server spawns and validates.
-- Luck roll = [[05-Luck-Slot-Machine]]; throw power = [[06-Throw-Slider]].
+- Luck roll = [[05-Luck-Slot-Machine]]; throw = [[06-Throw-Slider]] (slider picks biome, tap meter adds timing bonus).
 - Index like [[02-Reference-Animal-Index]] with a sugar-trail + bonus per completed biome. Pre-reveal tag for size/mutation, odds shown at reveal, upgrade signs, weather countdown.
 - Monetisation: boosts, sugar packs, gold bar, offline x2/cap, pen space, auto-throw, starter pack, cash and power packs (4 tiers, sized in minutes of progress), whale items (name tag, gold trails, pen skin). Every price/number is config; balance by simulator (targets: 1st minute full tutorial, 2nd biome <= 5 min, ~15 min avg session).
 - Open: paid random items may be a religious concern — consult a scholar (product-by-product).
