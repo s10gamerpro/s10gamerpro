@@ -1,0 +1,25 @@
+# Reference: shot and reveal (video 1, ~63 s)
+
+| Time | What happens | Frame |
+|---|---|---|
+| 0:03 | Scope view; "SHOOT AN ANIMAL!"; red FIRE button; vertical zoom slider; MAX RANGE marker | ![[shot-01-scope-view]] |
+| 0:06 | Floating rarity word above each animal (RARE) | ![[shot-02-rarity-labels-rare]] |
+| 0:36 | Aiming past range tints the scope red and shows "Too Far!" | ![[shot-03-too-far-message]] |
+| 0:44 / 0:48 | UNCOMMON and EPIC labels; rarer animals walk by less often | ![[shot-04-uncommon-labels]] ![[shot-05-epic-label]] |
+| 0:10 | After firing: "Luck x1" banner over slow dart cam | ![[shot-06-luck-x1-banner]] |
+| 0:12 | Three gold dice roll (x4 x5 x6) | ![[shot-07-luck-dice-rolling]] |
+| 0:14 | Result "Luck x120" in rainbow letters; biome name under it | ![[shot-08-luck-x120-result]] |
+| 0:16 | Dart cam flies through the biome, biome label on screen | ![[shot-09-dart-cam-biome-label]] |
+| 0:18 | Pixel egg appears with **[1 in 32]** and a size tag (BIG) | ![[reveal-01-egg-1-in-32-big]] |
+| 0:58 | Another egg, **[1 in 140]** | ![[reveal-02-egg-1-in-140]] |
+| 1:00 | Animal pops out, name tag BIG | ![[reveal-03-animal-pops-out-big]] |
+
+## Rules the owner confirmed
+- Unlimited misses, **no timer**; you wait for the animal you want.
+- Rarer animals walk in front of you less often (server weights spawns).
+
+## Takeaways
+- The **exact odds** ("1 in N") shown at the reveal is a strong hook.
+- The luck number gets flashier as it grows (plain green x1 → rainbow x120).
+- Size/mutation tag shows *before* the animal appears.
+- Inference (not certain): the dice multiply luck, then the egg shows the final odds.
