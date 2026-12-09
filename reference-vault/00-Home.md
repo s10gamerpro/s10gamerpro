@@ -9,5 +9,6 @@ Sources: two screen recordings of a reference game (sniper-style animal catcher)
 - [[04-Our-Design-Decisions]] — everything agreed so far (the log)
 - [[05-Luck-Slot-Machine]] — our replacement for the luck dice
 - [[06-Throw-Slider]] — left-side power slider coloured by biome
+- [[07-Tutorial]] — arrows and highlights, four-word lines
 
 Original videos stay in the Claude upload folder; frames live in `attachments/`.

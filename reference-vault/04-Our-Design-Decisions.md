@@ -5,7 +5,7 @@ Base: retheme of the *Throw Food for Dinosaurs* template (training, server-decid
 - Lure = sugar (invented sugars allowed: lollipops, matrix sugar cube...). Better sugar = more luck. Same for biomes and ants.
 - Creatures = ants. **Roaming pen** earns passive cash. Offline income: fraction of active, capped; all numbers in config.
 - **Training = pull-up bar ring.** Stand in ring, auto pull-ups; AFK allowed. Tapping the x2 bubble gives a slight buff. Bar tiers raise XP.
-- **No intro story.** Tutorial in the first minute: throw (tap at max power) → reveal → place ant in pen → shop (sugar) → pull-up bar.
+- **No intro story.** Guided tutorial ([[07-Tutorial]]: arrows + highlights, max four-word sentences, key words highlighted), in the first minute: throw (tap at max power) → reveal → place ant in pen → shop (sugar) → pull-up bar.
 - 10 biomes at launch, more per update. Ants: 5 each in biomes 1-5, 6 each in 6-10 (55). Distinct design per ant, one shared rig/animation set. Biome ideas: Sunny Lawn, Picnic Park, Mushroom Grove, Sandy Shore, Cookie Kitchen, Candy Kingdom, Frozen Freezer, Lava Forge, Neon Circuit City, Starlight Nebula.
 - Rarities: Common, Uncommon, Rare, Epic, Legendary, Mythic, Secret (more later). Early biomes cap low; new top rarity every ~2 biomes.
 - Sizes: Tiny x0.6, Normal x1, Big x2, Huge x4, Colossal x10. Mutations: Golden, Frosted, Rainbow, Glitch, Cosmic. Starting numbers only — to be balanced.

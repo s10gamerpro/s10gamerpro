@@ -14,7 +14,7 @@ Farm → Forest → Savanna → Jungle → Desert → Snow → Swamp → Ocean �
 - Snow: first Mythic ![[index-04-snow-first-mythic]]
 - Deep Sea: Secret ![[index-05-deep-sea-secret]]
 - Dino: Ancient, Spooky/Sakura: Divine, Robot City: Ethereal, Kingdom: Cosmic ![[index-06-robot-city]]
-- "?" biome with Mystery animals ![[index-07-mystery-biome]]
+- Alien Planet (Cosmic/Ethereal) then a "?" biome with Mystery animals ![[index-07-alien-planet-and-mystery]]
 - Extra tabs: **Limited** ![[index-08-limited-tab]] and **Event** ![[index-09-event-tab]]
 
 Rule: early biomes only reach Rare; a new top rarity opens about every two biomes.
