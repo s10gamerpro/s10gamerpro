@@ -1,0 +1,23 @@
+# Design ideas from the search tool (NOT evidence; use as a menu, test everything)
+
+Sound events (idea): throw = soft whoosh; landing = gentle crunch; success = short soft pop; miss = quiet air; common item = simple wooden chime; rare = distinct melodic chime; legendary = short flourish; duplicate = neutral collection sound; new area = unique theme. Principles: sounds carry information, celebrations proportional to what happened, separate music, effect and celebration volumes, pair key audio with visuals for muted players.
+
+Rarity colours (idea, not tested for colour-vision or contrast): common silver #B8C2CC circle; uncommon green #39C878 leaf; rare blue #399AF5 diamond; epic purple #AB65ED crystal; legendary gold #FFB82E crown; mythical coral #F76672 star; secret cyan #45E5E5 unique emblem. Always add a symbol and a written name; dark backing panels; verify contrast.
+
+Visual hierarchy (idea): target highest, main controls very high, item selection high, currency and progress medium, shortcuts medium, decoration low, particles lowest.
+
+Prototype animation timings (starting values only): button feedback 60 to 100 ms; hit 100 to 180 ms; landing 150 to 250 ms; collect 250 to 400 ms; normal reward 400 to 700 ms; new discovery 800 to 1,200 ms; optional special cutscene 2 to 3 s; skip available immediately.
+
+Safer big-moment cutscene concept: dim the surroundings gradually, a softly lit object appears, it opens to reveal the creature, a characteristic animation, rarity name and collection status, back to play. Reduced-motion version shows a static reward card.
+
+Collection design (idea): permanent set rewards, silhouettes for undiscovered items, a page per area, useful predictable compensation for duplicates, progress that preserves missed days. Counting an intro item toward the first milestone ("endowed progress") is promising but its source paper is unread.
+
+Monetisation boundaries (child-centred ideas): sell clearly shown cosmetics (decorations, accessories, throw effects, nameplates); avoid paid random items, paid luck multipliers, paid rerolls, paid streak repair, fake countdown sales, missed-day penalties. Healthier alternatives: cumulative days instead of consecutive streaks; resting creatures instead of hungry ones; recurring seasonal availability instead of one-time chances; preserve accumulated earnings; friendly goodbye animation; save at milestones.
+
+Touch and tutorial ideas (sizes UNVERIFIED, test on real phones): throw button 12 to 15 mm, primary 10 to 13 mm, secondary 9 to 11 mm, close at least 10 mm, creature touch area about 12 mm, gap 2 to 3 mm. Enlarged invisible touch areas, nearest-valid-target selection, HUD taps must not fall through to the world, one action per prompt, 3 to 7 words, demonstrate with an animated finger.
+
+Character design (ideas): large rounded head, big glossy eyes with small highlights, simple mouth, thick bent antennae, short chunky legs, minimal mandibles, one focal accessory, slow idle animation, mild-surprise reaction; per-creature personality animations. Capture feedback should look playful (squash and spring back, pop, creature goes into a bubble) not injured.
+
+Retention ideas: assistance for repeated misses (bigger target area), demonstrate again if the action is misunderstood, optional mastery challenges, keep rarity odds independent of hidden frustration or spending signals. Session structure sketch for a 5 to 10 minute session (unverified): reorient and see offline progress, throw and catch, discover, train or upgrade, collection milestone, optional customise or visit friends; natural stopping points after each action. Offline system ideas: predictable income, creatures do useful activities, friendly recap screen, no sadness or loss while away, no paid recovery of expired income, no guilt notifications. Seven-visit calendar idea: cumulative visits, no resets, no paid repair, rewards visible with no countdown, dismiss at once. Social ideas in priority order: visit another player's collection, display favourites, view discovered species, preset friendly reactions, cooperative shared task, photo mode; postpone trading (protections: two-stage confirmation, full item details, privacy settings, server-authoritative transactions, lock favourites).
+
+Metrics to measure after a test release: tutorial completion, first throw, first catch, time to first item, first purchase, collection usage, D1, D7, D30 retention, median session length and distribution, failed-tap rate, cutscene skip rate, visit rate, voluntary return rate, reported enjoyment. Caution: do not optimise for session length or login frequency alone with a young audience; compare long sessions against enjoyment.
